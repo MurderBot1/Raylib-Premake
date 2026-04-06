@@ -16,8 +16,8 @@ ___
 ___
 
 # Additional Install Info 
-## GCC
-### Windows
+## <img src="images/readme/gcc.png" height="20" /> GCC
+### <img src="images/readme/windows.png" height="20" /> Windows
 1. Go to [Msys2](https://www.msys2.org/)
 2. Download and run the installer
 3. Open ``` MSYS2 MINGW64 ```
@@ -26,8 +26,8 @@ ___
 6. Add ``` C:\msys64\ucrt64\bin ``` to your path
 7. Verify with ``` gcc --version ```
 
-### Linux
-#### Ubuntu / Debian  
+### <img src="images/readme/linux.png" height="20" /> Linux
+#### <img src="images/readme/ubuntu.png" height="20" /> Ubuntu / <img src="images/readme/debian.png" height="20" /> Debian  
 1. Open a terminal and run
 ```
 sudo apt update  
@@ -35,14 +35,14 @@ sudo apt install build-essential
 ```  
 2. To verify run ``` gcc --version ```  
 
-#### Fedora  
+#### <img src="images/readme/fedora.png" height="20" /> Fedora  
 1. Open a terminal and run
 ```
 sudo dnf install gcc gcc-c++ make  
 ```
 2. To verify run ``` gcc --version ```
 
-#### Arch / Manjaro  
+#### <img src="images/readme/archlinux.png" height="20" /> Arch / Manjaro  
 1. Open a terminal and run
 ```
 sudo pacman -Syu
@@ -84,7 +84,7 @@ ___
 # Additional Setup For IDEs
 Instructions for setting up this project for your IDE
 
-## <img src="images/vscode.png" height="20" /> Visual Studio Code
+## <img src="images/readme/vscode.png" height="20" /> Visual Studio Code
 Setup Instructions : 
 1. Go to the settings cog in the bottom left corner
 2. Go to the workspace tab
@@ -139,7 +139,28 @@ Additional Info :
  - To build you can now do ``` ctrl + shift + B ```
  - Replace ProjectName with the executable name
 
-## <img src="images/visualstudio.png" height="20" /> Visual Studio
+## <img src="images/readme/visualstudio.png" height="20" /> Visual Studio
 
+Setup Instructions : 
+1. 
+
+Additional Info : 
+ - 
+
+## <img src="images/readme/xcode.png" height="20" /> X Code
+
+Setup Instructions : 
+1. 
+
+Additional Info : 
+ - 
+
+## <img src="images/readme/vim.png" height="20" /> Vim
+
+Setup Instructions : 
+1. 
+
+Additional Info : 
+ - 
 
 ___
