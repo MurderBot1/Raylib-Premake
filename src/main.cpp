@@ -28,6 +28,9 @@ int main() {
     // Creates the window
     InitWindow(0, 0, APP_NAME);
 
+    // Start audio
+    InitAudioDevice();
+
     // Sets the target for FPS
     SetTargetFPS(FPS_TARGET);
 
