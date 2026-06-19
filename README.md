@@ -50,14 +50,14 @@ sudo pacman -S base-devel
 ```
 2. To verify run ``` gcc --version ```
 
-#### OpenSUSE 
+#### <img src="images/readme/opensuse.png" height="20" /> OpenSUSE 
 1. Open a terminal and run
 ```
 sudo zypper install gcc gcc-c++ make  
 ```
 2. To verify run ``` gcc --version ```
 
-### Mac
+### <img src="images/readme/apple.png" height="20" /> Mac
 1. Install Homebrew with
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"  
@@ -142,7 +142,8 @@ Additional Info :
 ## <img src="images/readme/visualstudio.png" height="20" /> Visual Studio
 
 Setup Instructions : 
-1. 
+1. Run ``` premake5 vsXXXX ``` where XXXX is your visual studio year
+2. Open the project in visual studio
 
 Additional Info : 
  - 
@@ -162,5 +163,5 @@ Setup Instructions :
 
 Additional Info : 
  - 
-
+ 
 ___
